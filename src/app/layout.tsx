@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
-import { GoogleAnalytics } from '@next/third-parties/google';
 import './globals.css';
 import { CartProvider } from '@/context/CartContext';
 import { StorefrontDraftsProvider } from '@/context/StorefrontDraftsContext';
 import { STORE_CONFIG } from '@/config/store';
 import { metadataBase, SITE_NAME, SITE_URL } from '@/lib/site';
-import { Clarity } from '@/components/analytics/Clarity';
+import { StoreAnalytics } from '@/components/analytics/StoreAnalytics';
 
 const googleAnalyticsId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const clarityProjectId = process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID;
@@ -60,8 +59,9 @@ export default function RootLayout({
         <StorefrontDraftsProvider>
           <CartProvider>{children}</CartProvider>
         </StorefrontDraftsProvider>
-        {googleAnalyticsId && <GoogleAnalytics gaId={googleAnalyticsId} />}
-        <Clarity projectId={clarityProjectId} />
+        {(googleAnalyticsId || clarityProjectId) && (
+          <StoreAnalytics googleAnalyticsId={googleAnalyticsId} clarityProjectId={clarityProjectId} />
+        )}
       </body>
     </html>
   );

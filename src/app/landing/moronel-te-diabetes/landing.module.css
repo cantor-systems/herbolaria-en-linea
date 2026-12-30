@@ -1,0 +1,837 @@
+.landing {
+  --forest:#233f2c;
+  --white:#fffdf8;
+  --cream:#f8f5ed;
+  --linen:#efebe0;
+  --muted:#596657;
+  --line:#dedcd1;
+  --light:#e8eddf;
+  --amber:#81451f;
+  --pale:#f2e4d3;
+}
+
+.landing * {
+  box-sizing:border-box;
+}
+
+.landing {
+  margin:0;
+  font-family:var(--dm),Arial,sans-serif;
+  color:var(--muted);
+  background:var(--white);
+  line-height:1.46;
+}
+
+.landing h1,
+.landing h2,
+.landing h3,
+.landing p {
+  margin:0;
+}
+
+.landing h1,
+.landing h2,
+.landing h3 {
+  font-family:var(--fraunces),Georgia,serif;
+  font-weight:400;
+  color:var(--forest);
+  line-height:1.18;
+}
+
+.landing h1 {
+  font-size:65px;
+}
+
+.landing h2 {
+  font-size:39px;
+}
+
+.landing h3 {
+  font-size:24px;
+}
+
+.landing p {
+  font-size:17px;
+}
+
+.landing img {
+  display:block;
+  max-width:100%;
+  border-radius:8px;
+}
+
+.landing :global(.wrap) {
+  max-width:1248px;
+  width:calc(100% - 80px);
+  margin:auto;
+}
+
+.landing header {
+  font:30px var(--fraunces),Georgia,serif;
+  color:var(--forest);
+  text-align:center;
+  padding:18px 12px;
+}
+
+.landing :global(.hero) {
+  background:var(--cream);
+  text-align:center;
+  padding:35px 0 32px;
+}
+
+.landing :global(.subtitle) {
+  font:34px var(--fraunces),Georgia,serif;
+  color:var(--forest);
+  margin:15px 0 22px;
+}
+
+.landing :global(.hero) img {
+  width:min(730px,100%);
+  aspect-ratio:730/486;
+  object-fit:cover;
+  margin:auto;
+}
+
+.landing :global(.intro) {
+  font-size:20px;
+  max-width:840px;
+  margin:25px auto 0;
+  color:var(--forest);
+}
+
+.landing :global(.split) {
+  display:grid;
+  grid-template-columns:46% 1fr;
+  gap:5.5%;
+  align-items:center;
+  padding-block:42px;
+}
+
+.landing :global(.split)>img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  min-height:375px;
+}
+
+@media (min-width: 701px) {
+  .landing :global(.identity) > img {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 574 / 474;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.landing :global(.identity) p,
+.landing :global(.prep) p,
+.landing :global(.precautions) p {
+  margin-top:12px;
+}
+
+.landing :global(.identity) h3 {
+  margin-top:16px;
+}
+
+.landing :global(.benefits) {
+  padding:28px 0 35px;
+}
+
+.landing :global(.benefits)>p {
+  margin:20px 0;
+}
+
+.landing :global(.benefit-grid) {
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:16px;
+}
+
+.landing :global(.card) {
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:17px;
+  background:var(--white);
+}
+
+.landing :global(.card) p {
+  margin:10px 0 0;
+}
+
+.landing :global(.benefit) {
+  grid-column:span 2;
+}
+
+.landing :global(.benefit):nth-child(n+4) {
+  grid-column:span 3;
+}
+
+.landing :global(.benefit) h3 {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.landing :global(.pictogram) {
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  flex:0 0 46px;
+  background:var(--icon-bg);
+  color:var(--icon-fg);
+  border-radius:8px;
+}
+
+.landing :global(.pictogram) svg {
+  width:29px;
+  height:29px;
+}
+
+.landing :global(.purchase) {
+  background:var(--forest);
+  color:var(--white);
+  padding:34px 0 40px;
+}
+
+.landing :global(.cta-grid) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) min(398px,45%);
+  gap:40px;
+  align-items:center;
+}
+
+.landing :global(.purchase) h2,
+.landing :global(.purchase) p,
+.landing :global(.purchase) :global(.price) {
+  color:var(--white);
+}
+
+.landing :global(.purchase) p,
+.landing :global(.closing) p {
+  margin-top:17px;
+}
+
+.landing :global(.price) {
+  font-weight:700;
+  font-size:27px;
+  color:var(--forest);
+  margin-top:6px;
+}
+
+.landing :global(.price) small {
+  font-weight:400;
+  font-size:12px;
+}
+
+.landing :global(.buttons) {
+  display:grid;
+  gap:10px;
+  margin-top:10px;
+}
+
+.landing :global(.btn),
+.landing :global(.text-btn) {
+  font:700 15px var(--dm),sans-serif;
+  cursor:pointer;
+  border:1px solid var(--forest);
+  border-radius:6px;
+  padding:12px 16px;
+  min-height:45px;
+  background:var(--forest);
+  color:var(--white);
+  text-align:center;
+  width:100%;
+}
+
+.landing :global(.btn):global(.outline) {
+  color:var(--forest);
+  background:transparent;
+}
+
+.landing :global(.purchase) :global(.btn),
+.landing :global(.bottom) :global(.btn) {
+  background:var(--cream);
+  color:var(--forest);
+  border-color:var(--cream);
+}
+
+.landing :global(.purchase) :global(.outline),
+.landing :global(.bottom) :global(.outline) {
+  background:transparent;
+  color:var(--white);
+  border-color:#a8b8a7;
+}
+
+.landing :global(.faq) {
+  background:var(--linen);
+  padding:30px 0;
+}
+
+.landing :global(.faq-grid) {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin-top:21px;
+}
+
+.landing :global(.prep) {
+  background:var(--cream);
+}
+
+.landing :global(.prep) :global(.split)>img {
+  height:380px;
+  min-height:0;
+}
+
+.landing :global(.eyebrow) {
+  font-size:12px;
+  font-weight:700;
+}
+
+.landing :global(.prep) h2 {
+  margin-top:10px;
+}
+
+.landing :global(.steps) {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  margin-top:20px;
+}
+
+.landing :global(.steps) article {
+  display:flex;
+  gap:9px;
+}
+
+.landing :global(.steps) span {
+  font-weight:700;
+  min-width: 2ch;
+  white-space: nowrap;
+}
+
+.landing :global(.steps) strong {
+  color:var(--forest);
+  font-size:18px;
+}
+
+.landing :global(.steps) p {
+  font-size:15px;
+  margin-top:4px;
+}
+
+.landing :global(.precautions) {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  padding:33px 0;
+  gap:26px;
+}
+
+.landing :global(.precautions) article+article {
+  border-left:1px solid var(--line);
+  padding-left:25px;
+}
+
+.landing :global(.precautions) h2 {
+  font-size:31px;
+}
+
+.landing :global(.collection) {
+  background:var(--cream);
+  padding:35px 0;
+}
+
+.landing :global(.collection) h2,
+.landing :global(.collection)>:global(.wrap)>p {
+  text-align:center;
+}
+
+.landing :global(.collection)>:global(.wrap)>p {
+  margin-top:10px;
+}
+
+.landing :global(.product-grid) {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:25px;
+}
+
+.landing :global(.product) {
+  border:1px solid var(--line);
+  border-radius:8px;
+  overflow:hidden;
+  background:var(--white);
+}
+
+.landing :global(.product)>img {
+  width:100%;
+  height:auto;
+  aspect-ratio:1 / 1;
+  object-fit:contain;
+  object-position:center;
+  padding:0;
+  background:var(--light);
+  border-radius:0;
+}
+
+.landing :global(.product-info) {
+  padding:18px;
+}
+
+.landing :global(.product) :global(.size) {
+  font-size:13px;
+  display:block;
+  margin-top:7px;
+}
+
+.landing :global(.product) p {
+  font-size:15px;
+  margin-top:8px;
+}
+
+.landing :global(.product) :global(.price) {
+  margin:14px 0;
+}
+
+.landing :global(.text-btn) {
+  padding:5px 0;
+  min-height:24px;
+  background:transparent;
+  border:0;
+  color:var(--forest);
+  font-size:12px;
+}
+
+.landing :global(.closing) {
+  background:var(--light);
+  padding:30px 0 35px;
+}
+
+.landing footer {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  padding-block:28px;
+}
+
+.landing footer span {
+  font:26px var(--fraunces);
+  color:var(--forest);
+}
+
+.landing footer small {
+  font-size:13px;
+}
+
+.landing :global(.bottom) {
+  background:var(--forest);
+  color:var(--white);
+  padding:13px 0;
+}
+
+.landing :global(.bottom) :global(.wrap) {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+.landing :global(.bottom) :global(.buttons) {
+  display:flex;
+  gap:14px;
+  margin:0;
+}
+
+.landing :global(.bottom) :global(.btn) {
+  min-width:0;
+  flex:1;
+}
+
+@media (max-width: 700px) {
+.landing :global(.wrap) {
+  width:calc(100% - 40px);
+}
+
+.landing h1 {
+  font-size:44px;
+}
+
+.landing h2 {
+  font-size:30px;
+}
+
+.landing h3 {
+  font-size:24px;
+}
+
+.landing p {
+  font-size:15px;
+  line-height:1.47;
+}
+
+.landing header {
+  font-size:24px;
+  padding:12px 10px;
+}
+
+.landing :global(.hero) {
+  text-align:left;
+  padding:22px 0 24px;
+}
+
+.landing :global(.subtitle) {
+  font-size:27px;
+  margin:27px 0 17px;
+}
+
+.landing :global(.hero) img {
+  aspect-ratio:350/235;
+}
+
+.landing :global(.intro) {
+  font-size:16px;
+  margin-top:18px;
+}
+
+.landing :global(.split) {
+  grid-template-columns:1fr;
+  gap:20px;
+  padding-block:24px;
+}
+
+.landing :global(.split)>img {
+  height:222px;
+  min-height:0;
+  object-fit:cover;
+}
+
+.landing :global(.identity) h3 {
+  margin-top:16px;
+}
+
+.landing :global(.benefits) {
+  padding:25px 0;
+}
+
+.landing :global(.benefits)>p {
+  margin:12px 0 16px;
+}
+
+.landing :global(.benefit-grid),
+.landing :global(.faq-grid) {
+  grid-template-columns:1fr;
+  gap:10px;
+}
+
+.landing :global(.benefit),
+.landing :global(.benefit):nth-child(n+4) {
+  grid-column:auto;
+}
+
+.landing :global(.card) {
+  padding:15px;
+}
+
+.landing :global(.card) h3 {
+  font-size:18px;
+}
+
+.landing :global(.card) p {
+  font-size:14px;
+}
+
+.landing :global(.pictogram) {
+  width:39px;
+  height:39px;
+  flex-basis:39px;
+}
+
+.landing :global(.pictogram) svg {
+  width:25px;
+  height:25px;
+}
+
+.landing :global(.cta-grid) {
+  grid-template-columns:1fr;
+  gap:14px;
+}
+
+.landing :global(.purchase),
+.landing :global(.closing) {
+  padding:24px 0 28px;
+}
+
+.landing :global(.purchase) p,
+.landing :global(.closing) p {
+  font-size:14px;
+  margin-top:13px;
+}
+
+.landing :global(.purchase) strong {
+  font-size:13px;
+}
+
+.landing :global(.price) {
+  font-size:23px;
+}
+
+.landing :global(.btn) {
+  font-size:13px;
+  min-height:40px;
+  padding:10px 8px;
+}
+
+.landing :global(.faq) {
+  padding:24px 0;
+}
+
+.landing :global(.faq-grid) {
+  margin-top:16px;
+}
+
+.landing :global(.prep) :global(.split)>img {
+  height:196px;
+}
+
+.landing :global(.steps) {
+  gap:15px;
+}
+
+.landing :global(.steps) article {
+  display:block;
+}
+
+.landing :global(.steps) span {
+  font-size:11px;
+}
+
+.landing :global(.steps) strong {
+  font-size:15px;
+}
+
+.landing :global(.steps) p {
+  font-size:12px;
+}
+
+.landing :global(.precautions) {
+  grid-template-columns:1fr;
+  gap:20px;
+  padding-block:24px;
+}
+
+.landing :global(.precautions) article+article {
+  border-left:0;
+  border-top:1px solid var(--line);
+  padding:16px 0 0;
+}
+
+.landing :global(.precautions) h2 {
+  font-size:28px;
+}
+
+.landing :global(.collection) {
+  padding:25px 0;
+}
+
+.landing :global(.collection) h2,
+.landing :global(.collection)>:global(.wrap)>p {
+  text-align:left;
+}
+
+.landing :global(.product-grid) {
+  grid-template-columns:1fr;
+  gap:14px;
+  margin-top:16px;
+}
+
+.landing :global(.product) {
+  display:grid;
+  grid-template-columns:min(130px,38%) minmax(0,1fr);
+}
+
+.landing :global(.product)>img {
+  aspect-ratio:auto;
+  height:100%;
+  min-height:200px;
+  padding:0;
+}
+
+.landing :global(.product-info) {
+  padding:12px;
+  min-width:0;
+}
+
+.landing :global(.product) h3 {
+  font-size:23px;
+}
+
+.landing :global(.product) :global(.size) {
+  font-size:10px;
+}
+
+.landing :global(.product) p {
+  font-size:12px;
+}
+
+.landing :global(.product) :global(.price) {
+  font-size:19px;
+  margin:10px 0;
+}
+
+.landing :global(.product) :global(.price) small {
+  font-size:9px;
+}
+
+.landing :global(.product) :global(.btn) {
+  min-height:32px;
+  font-size:11px;
+  padding:7px;
+}
+
+.landing :global(.text-btn) {
+  font-size:10px;
+}
+
+.landing :global(.closing) :global(.buttons) {
+  margin:0;
+}
+
+.landing :global(.closing) h2 {
+  font-size:29px;
+}
+
+.landing footer {
+  flex-direction:column;
+  padding-block:24px;
+}
+
+.landing footer span {
+  font-size:23px;
+}
+
+.landing footer small {
+  font-size:11px;
+  color:var(--amber);
+}
+
+.landing :global(.bottom) {
+  background:var(--white);
+  border-block:1px solid var(--line);
+}
+
+.landing :global(.bottom) :global(.wrap) {
+  display:block;
+}
+
+.landing :global(.bottom) strong {
+  display:none;
+}
+
+.landing :global(.bottom) :global(.buttons) {
+  display:flex;
+  gap:10px;
+}
+
+.landing :global(.bottom) :global(.btn) {
+  min-width:0;
+  flex:1;
+  background:var(--forest);
+  color:var(--white);
+  border-color:var(--forest);
+}
+
+.landing :global(.bottom) :global(.outline) {
+  background:var(--white);
+  color:var(--forest);
+}
+
+}
+.landing {
+  overflow-wrap:anywhere;
+  isolation:isolate;
+}
+
+.landing :global(.closing) :global(.outline) {
+  background:var(--white);
+}
+
+.landing :global(.bottom) :global(.buttons) {
+  width:min(510px,75%);
+}
+
+.landing [data-action] {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+.landing [data-action] > svg {
+  flex:none;
+  width:18px;
+  height:18px;
+}
+
+.landing [data-action]:focus-visible {
+  outline:3px solid #b86c28;
+  outline-offset:2px;
+}
+
+.landing button:disabled {
+  cursor:not-allowed;
+  opacity:.7;
+}
+
+@media (max-width: 700px) {
+.landing :global(.bottom) :global(.buttons) {
+  width:100%;
+}
+
+.landing :global(.card) {
+  padding-bottom:24px;
+}
+
+.landing :global(.purchase),
+.landing :global(.faq) {
+  padding-bottom:52px;
+}
+
+.landing :global(.prep) {
+  margin-top:20px;
+}
+
+.landing :global(.prep) :global(.split) {
+  padding-bottom:72px;
+}
+
+.landing :global(.product-info) {
+  display:flex;
+  flex-direction:column;
+  padding-bottom:0;
+}
+
+.landing :global(.product) p {
+  margin-top:17px;
+}
+
+.landing :global(.product) :global(.price) {
+  margin:auto 0 2px;
+}
+
+.landing :global(.product)>img {
+  border-radius:6px;
+}
+
+.landing :global(.collection) {
+  padding-bottom:40px;
+}
+
+.landing :global(.closing) {
+  padding-bottom:5px;
+}
+
+}
