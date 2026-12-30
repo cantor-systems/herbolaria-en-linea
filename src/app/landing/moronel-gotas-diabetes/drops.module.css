@@ -1,0 +1,74 @@
+/* V3 overrides for the shared Botanical Editorial layout. */
+.drops :global(.hero) img {
+  object-position: center;
+}
+
+.drops :global(.steps) span {
+  flex-shrink: 0;
+}
+
+.drops :global(.buttons) [data-action],
+.drops :global(.product-info) [data-action] {
+  line-height: 1.2;
+}
+
+@media (min-width: 701px) {
+  .drops :global(.prep) :global(.split) > img {
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .drops :global(.product-grid) :global(.product-info) {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .drops :global(.product-grid) :global(.product) {
+    grid-template-columns: 130px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .drops :global(.product-grid) :global(.product) > img {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1;
+    align-self: center;
+  }
+
+  .drops :global(.product-info) [data-action] > svg {
+    width: 14px;
+    height: 14px;
+    flex-basis: 14px;
+  }
+
+  .drops :global(.steps) article {
+    display: flex;
+    gap: 6px;
+  }
+
+  .drops :global(.bottom) :global(.btn) {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .drops :global(.bottom) [data-action] > svg {
+    width: 15px;
+    height: 15px;
+    flex-basis: 15px;
+  }
+}
+
+@media (max-width: 350px) {
+  .drops :global(.wrap) {
+    width: calc(100% - 28px);
+  }
+
+  .drops :global(.product-grid) :global(.product) {
+    grid-template-columns: 108px minmax(0, 1fr);
+  }
+
+  .drops :global(.bottom) :global(.btn) {
+    padding: 8px 4px;
+  }
+}
