@@ -1,6 +1,8 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
-export const config = { matcher: '/landing/:path*' };
+export const config = {
+  matcher: ['/landing/moronel-te-diabetes', '/landing/moronel-gotas-diabetes'],
+};
 
 export function proxy(request: NextRequest) {
   // A client-side transition could retain scripts already running in the store.
