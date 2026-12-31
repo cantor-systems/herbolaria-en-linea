@@ -51,7 +51,8 @@ export const moronelTeCopy: LandingCopy = {
       { question: '¿Cuánto tiempo dura la bolsa de 240 gramos?', answer: 'La presentación de Moronel Té de 240 gramos tiene un rendimiento estimado de 30 días, dependiendo de la cantidad consumida.' },
       { question: '¿Sirve para la diabetes tipo 2?', answer: 'Sí, el Moronel ayuda a controlar la diabetes de forma natural, reduce la glucosa en la sangre, mejora la circulación y limpia los riñones.' },
       { question: '¿El Moronel sirve para el cáncer?', answer: 'Sí, el Moronel ha demostrado, en diversos tipos de cáncer, ser de mucha ayuda como auxiliar para fortalecer las defensas y combatir tumores cancerígenos.' },
-          ],
+      { question: '¿Cuánto tiempo debe tomarse?', answer: 'El tiempo de consumo varía de una persona a otra. Solicita asesoría sobre cómo tomarlo.' },
+    ],
   },
   preparation: {
     eyebrow: 'PREPARACIÓN',

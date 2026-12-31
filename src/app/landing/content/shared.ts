@@ -14,7 +14,7 @@ export const sharedCopy = {
   },
   consumptionTimeFaq: {
     question: '¿Cuánto tiempo debe tomarse?',
-    answer: 'El tiempo de consumo varía de una persona a otra.',
+    answer: 'El tiempo de consumo varía de una persona a otra. Solicita asesoría sobre cómo tomarlo.',
   },
   contraindications: {
     title: 'Contraindicaciones',
