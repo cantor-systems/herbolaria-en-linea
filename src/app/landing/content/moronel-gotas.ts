@@ -48,10 +48,7 @@ export const moronelGotasCopy: LandingCopy = {
     items: [
       { question: '¿Qué precio tiene?', answer: 'El frasco de Moronel Gotas de 50 ml tiene un precio de {{drops}} MXN.' },
       sharedCopy.deliveryFaq,
-      { question: '¿En cuánto tiempo llega?', answer: 'El plazo estimado de entrega a domicilio es de 1 a 5 días hábiles.' },
-      sharedCopy.consumptionTimeFaq,
       { question: '¿Cuánto tiempo dura el frasco de 50 ml?', answer: 'La presentación de Moronel Gotas de 50 ml tiene un rendimiento estimado de 30 días, dependiendo de la cantidad consumida.' },
-      { question: '¿Cuánto tiempo debe tomarse?', answer: 'El tiempo de consumo varía de una persona a otra. Pide asesoría sobre cómo tomarlo.' },
       { question: '¿Sirve para la diabetes tipo 2?', answer: 'Sí, el Moronel ayuda a controlar la diabetes de forma natural, reduce la glucosa en la sangre, mejora la circulación y limpia los riñones.' },
       { question: '¿El Moronel sirve para el cáncer?', answer: 'Sí, el Moronel ha demostrado, en diversos tipos de cáncer, ser de mucha ayuda como auxiliar para fortalecer las defensas y combatir tumores cancerígenos.' },
     ],
