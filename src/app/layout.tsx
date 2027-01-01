@@ -5,9 +5,11 @@ import { StorefrontDraftsProvider } from '@/context/StorefrontDraftsContext';
 import { STORE_CONFIG } from '@/config/store';
 import { metadataBase, SITE_NAME, SITE_URL } from '@/lib/site';
 import { StoreAnalytics } from '@/components/analytics/StoreAnalytics';
+import { MetaPixel } from '@/components/analytics/MetaPixel';
 
 const googleAnalyticsId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const clarityProjectId = process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID;
+const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 const websiteStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -62,6 +64,7 @@ export default function RootLayout({
         {(googleAnalyticsId || clarityProjectId) && (
           <StoreAnalytics googleAnalyticsId={googleAnalyticsId} clarityProjectId={clarityProjectId} />
         )}
+        {metaPixelId && <MetaPixel pixelId={metaPixelId} />}
       </body>
     </html>
   );
